@@ -4,4 +4,4 @@ Xindi is a lightweight PHP content management system ideally suited to smaller w
 
 ## Content
 
-[Installation Instructions](https://github.com/simonbingham/xindi-php/wiki/Installation)
+[Installation](https://github.com/simonbingham/xindi-php/wiki/Installation)
