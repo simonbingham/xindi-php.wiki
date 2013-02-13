@@ -5,7 +5,7 @@
 3. [Download and unzip Xindi-PHP to your webroot.](https://github.com/simonbingham/xindi-php/archive/master.zip)
 4. Create a MYSQL database called 'xindi-php' and run the 'setup.sql' script against it.
 5. Open the 'index.php', 'admin/index.php' and 'public/index.php' files in your editor and add the hostname of your machine to the '$dev_host_names' list in each of the files.*
-6. Open the 'admin/config/development/database.php' and 'public/config/development/database.php' files in your editor and add the connection information for your database.
+6. Open the 'admin/config/development/database.php' and 'public/config/development/database.php' files in your editor and enter the connection settings for your database.
 7. That's it!
 
 You can now access the public site at [http://localhost/xindi-php/](http://localhost/xindi-php/) and admin at [http://localhost/xindi-php/admin](http://localhost/xindi-php/admin).
