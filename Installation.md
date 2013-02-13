@@ -10,4 +10,4 @@
 
 You can now access the public site at [http://localhost/xindi-php/](http://localhost/xindi-php/) and admin at [http://localhost/xindi-php/admin](http://localhost/xindi-php/admin).
 
-/* This step of quite cumbersome so I'll look at improving it in the future.
+** This step of quite cumbersome so I'll look at improving it in the future.
