@@ -1,6 +1,8 @@
 # Welcome
 
-Xindi is a lightweight PHP content management system ideally suited to smaller websites.
+Xindi is a small, lightweight and flexible PHP content management system. It's great for web developers looking for a simple way to make site content editable by their clients.
+
+Open source, free and flexible, Xindi is a great choice for your next web project.
 
 ## Content
 
