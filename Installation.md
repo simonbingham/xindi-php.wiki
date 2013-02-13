@@ -2,7 +2,7 @@
 
 1. [Download and unzip CodeIgniter.](http://ellislab.com/codeigniter)
 2. Copy the 'system' directory to your webroot and rename it 'codeigniter'.
-3. Download and unzip Xindi-PHP to your webroot.
+3. [Download and unzip Xindi-PHP to your webroot.](https://github.com/simonbingham/xindi-php/archive/master.zip)
 4. Create a MYSQL database called 'xindi-php' and run the 'setup.sql' script against it.
 5. Open the 'index.php', 'admin/index.php' and 'public/index.php' files in your editor and add the hostname of your machine to the '$dev_host_names' lists in each of the files.*
 6. Open the 'admin/config/development/database.php' and 'public/config/development/database.php' files in your editor and add the connection information for your database.
