@@ -1,6 +1,6 @@
 # Installation
 
-1. [Download and unzip CodeIgniter.](http://ellislab.com/codeigniter).
+1. [Download and unzip CodeIgniter.](http://ellislab.com/codeigniter)
 2. Copy the 'system' directory to your webroot and rename it 'codeigniter'.
 3. Download and unzip Xindi-PHP to your webroot.
 4. Create a MYSQL database called 'xindi-php' and run the 'setup.sql' script against it.
