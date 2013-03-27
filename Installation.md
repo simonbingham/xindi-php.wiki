@@ -8,6 +8,6 @@
 6. Open the 'admin/config/development/database.php' and 'public/config/development/database.php' files in your editor and enter the connection settings for your database.
 7. That's it!
 
-You can now access the public site at [http://localhost/xindi-php/](http://localhost/xindi-php/) and admin at [http://localhost/xindi-php/admin](http://localhost/xindi-php/admin).
+You can now access the public site at [http://localhost/xindi-php/](http://localhost/xindi-php/) and admin at [http://localhost/xindi-php/admin](http://localhost/xindi-php/admin). The default login details for the admin are 'admin@getxindi.com' and 'password'.
 
 ** This step is a little cumbersome so I'll look at improving it in the future.
