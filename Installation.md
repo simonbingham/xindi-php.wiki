@@ -9,4 +9,4 @@
 7. Ensure the cache directory is writable.
 8. That's it!
 
-You can now access the public site at [http://localhost/xindi-php/](http://localhost/xindi-php/) and admin at [http://localhost/xindi-php/admin](http://localhost/xindi-php/admin). The default login details for the admin are 'admin@getxindi.com' and 'password'.
+You can now access the public site at [http://localhost/xindi-php/](http://localhost/xindi-php/) and admin at [http://localhost/xindi-php/admin](http://localhost/xindi-php/admin). The default login details for the admin are 'admin@example.com' and 'password'.
